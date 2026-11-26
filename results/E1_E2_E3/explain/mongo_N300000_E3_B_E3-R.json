@@ -1,0 +1,208 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "dbms_index_lab.orders",
+    "parsedQuery": {
+      "$and": [
+        {
+          "region": {
+            "$eq": "Hanoi"
+          }
+        },
+        {
+          "status": {
+            "$eq": "completed"
+          }
+        },
+        {
+          "created_at": {
+            "$lt": "2026-06-08 00:00:00"
+          }
+        },
+        {
+          "created_at": {
+            "$gte": "2026-06-01 00:00:00"
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "BAADA7CD",
+    "planCacheShapeHash": "BAADA7CD",
+    "planCacheKey": "77F08602",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 414,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "transformBy": {
+        "_id": 1,
+        "status": 1,
+        "region": 1,
+        "created_at": 1
+      },
+      "inputStage": {
+        "stage": "FETCH",
+        "nss": "dbms_index_lab.orders",
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nss": "dbms_index_lab.orders",
+          "keyPattern": {
+            "created_at": -1,
+            "status": 1,
+            "region": 1
+          },
+          "indexName": "idx_date_status_region",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "created_at": [],
+            "status": [],
+            "region": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "created_at": [
+              "(new Date(1780876800000), new Date(1780272000000)]"
+            ],
+            "status": [
+              "[\"completed\", \"completed\"]"
+            ],
+            "region": [
+              "[\"Hanoi\", \"Hanoi\"]"
+            ]
+          }
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 587,
+    "executionTimeMillis": 12,
+    "executionTimeMicros": 12213,
+    "totalKeysExamined": 3130,
+    "totalDocsExamined": 587,
+    "executionStages": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "nReturned": 587,
+      "executionTimeMillisEstimate": 7,
+      "works": 3130,
+      "advanced": 587,
+      "needTime": 2542,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "transformBy": {
+        "_id": 1,
+        "status": 1,
+        "region": 1,
+        "created_at": 1
+      },
+      "inputStage": {
+        "stage": "FETCH",
+        "nReturned": 587,
+        "executionTimeMillisEstimate": 7,
+        "works": 3130,
+        "advanced": 587,
+        "needTime": 2542,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "nss": "dbms_index_lab.orders",
+        "docsExamined": 587,
+        "alreadyHasObj": 0,
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nReturned": 587,
+          "executionTimeMillisEstimate": 7,
+          "works": 3130,
+          "advanced": 587,
+          "needTime": 2542,
+          "needYield": 0,
+          "saveState": 0,
+          "restoreState": 0,
+          "isEOF": 1,
+          "nss": "dbms_index_lab.orders",
+          "keyPattern": {
+            "created_at": -1,
+            "status": 1,
+            "region": 1
+          },
+          "indexName": "idx_date_status_region",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "created_at": [],
+            "status": [],
+            "region": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "created_at": [
+              "(new Date(1780876800000), new Date(1780272000000)]"
+            ],
+            "status": [
+              "[\"completed\", \"completed\"]"
+            ],
+            "region": [
+              "[\"Hanoi\", \"Hanoi\"]"
+            ]
+          },
+          "keysExamined": 3130,
+          "seeks": 2543,
+          "dupsTested": 0,
+          "dupsDropped": 0,
+          "peakTrackedMemBytes": 0
+        }
+      }
+    }
+  },
+  "queryShapeHash": "52C5813F7F0DF8A7FF3583E2591B6B7D60D3BF87B4F20865129FD43E9078A58A",
+  "command": {
+    "find": "orders",
+    "filter": {
+      "status": "completed",
+      "region": "Hanoi",
+      "created_at": {
+        "$gte": "2026-06-01 00:00:00",
+        "$lt": "2026-06-08 00:00:00"
+      }
+    },
+    "projection": {
+      "_id": 1,
+      "status": 1,
+      "region": 1,
+      "created_at": 1
+    },
+    "$db": "dbms_index_lab"
+  },
+  "serverInfo": {
+    "host": "DESKTOP-AM0ER00",
+    "port": 27017,
+    "version": "9.0.8",
+    "gitVersion": "115a0fe2dcd8edd5bacd4557bd2e741a8e080665"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}

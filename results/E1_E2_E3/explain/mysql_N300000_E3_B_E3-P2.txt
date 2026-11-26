@@ -1,0 +1,8 @@
+=== EXPLAIN ===
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	orders	None	range	idx_date_status_region	idx_date_status_region	5	None	3129	100.0	Using where; Using index
+
+=== EXPLAIN ANALYZE ===
+-> Filter: ((orders.created_at >= TIMESTAMP'2026-06-01 00:00:00') and (orders.created_at < TIMESTAMP'2026-06-08 00:00:00'))  (cost=693 rows=3129) (actual time=0.178..2.49 rows=3129 loops=1)
+    -> Covering index range scan on orders using idx_date_status_region over ('2026-06-08 00:00:00' < created_at <= '2026-06-01 00:00:00')  (cost=693 rows=3129) (actual time=0.175..1.85 rows=3129 loops=1)
+

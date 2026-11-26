@@ -1,0 +1,9 @@
+=== EXPLAIN ===
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	orders	None	index	idx_date_status_region	idx_date_status_region	169	None	100	1.0	Using where; Using index
+
+=== EXPLAIN ANALYZE ===
+-> Limit: 100 row(s)  (cost=10.1 rows=1) (actual time=0.0304..0.348 rows=100 loops=1)
+    -> Filter: ((orders.region = 'Hanoi') and (orders.`status` = 'completed'))  (cost=10.1 rows=1) (actual time=0.0297..0.337 rows=100 loops=1)
+        -> Covering index scan on orders using idx_date_status_region  (cost=10.1 rows=100) (actual time=0.025..0.242 rows=476 loops=1)
+

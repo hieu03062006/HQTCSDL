@@ -1,0 +1,8 @@
+=== EXPLAIN ===
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	orders	None	index	idx_date_status_region	idx_date_status_region	169	None	298083	10.0	Using where; Using index
+
+=== EXPLAIN ANALYZE ===
+-> Filter: (orders.`status` = 'completed')  (cost=30377 rows=29808) (actual time=0.232..294 rows=180383 loops=1)
+    -> Covering index scan on orders using idx_date_status_region  (cost=30377 rows=298083) (actual time=0.228..227 rows=300000 loops=1)
+

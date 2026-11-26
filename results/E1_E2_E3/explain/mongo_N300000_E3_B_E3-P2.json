@@ -1,0 +1,196 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "dbms_index_lab.orders",
+    "parsedQuery": {
+      "$and": [
+        {
+          "created_at": {
+            "$lt": "2026-06-08 00:00:00"
+          }
+        },
+        {
+          "created_at": {
+            "$gte": "2026-06-01 00:00:00"
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "25CDD65A",
+    "planCacheShapeHash": "25CDD65A",
+    "planCacheKey": "826ED7A9",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 383,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "transformBy": {
+        "_id": 1,
+        "status": 1,
+        "region": 1,
+        "created_at": 1
+      },
+      "inputStage": {
+        "stage": "FETCH",
+        "nss": "dbms_index_lab.orders",
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nss": "dbms_index_lab.orders",
+          "keyPattern": {
+            "created_at": -1,
+            "status": 1,
+            "region": 1
+          },
+          "indexName": "idx_date_status_region",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "created_at": [],
+            "status": [],
+            "region": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "created_at": [
+              "(new Date(1780876800000), new Date(1780272000000)]"
+            ],
+            "status": [
+              "[MinKey, MaxKey]"
+            ],
+            "region": [
+              "[MinKey, MaxKey]"
+            ]
+          }
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 3129,
+    "executionTimeMillis": 16,
+    "executionTimeMicros": 16625,
+    "totalKeysExamined": 3129,
+    "totalDocsExamined": 3129,
+    "executionStages": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "nReturned": 3129,
+      "executionTimeMillisEstimate": 11,
+      "works": 3130,
+      "advanced": 3129,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 1,
+      "restoreState": 1,
+      "isEOF": 1,
+      "transformBy": {
+        "_id": 1,
+        "status": 1,
+        "region": 1,
+        "created_at": 1
+      },
+      "inputStage": {
+        "stage": "FETCH",
+        "nReturned": 3129,
+        "executionTimeMillisEstimate": 11,
+        "works": 3130,
+        "advanced": 3129,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 1,
+        "restoreState": 1,
+        "isEOF": 1,
+        "nss": "dbms_index_lab.orders",
+        "docsExamined": 3129,
+        "alreadyHasObj": 0,
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nReturned": 3129,
+          "executionTimeMillisEstimate": 8,
+          "works": 3130,
+          "advanced": 3129,
+          "needTime": 0,
+          "needYield": 0,
+          "saveState": 1,
+          "restoreState": 1,
+          "isEOF": 1,
+          "nss": "dbms_index_lab.orders",
+          "keyPattern": {
+            "created_at": -1,
+            "status": 1,
+            "region": 1
+          },
+          "indexName": "idx_date_status_region",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "created_at": [],
+            "status": [],
+            "region": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "created_at": [
+              "(new Date(1780876800000), new Date(1780272000000)]"
+            ],
+            "status": [
+              "[MinKey, MaxKey]"
+            ],
+            "region": [
+              "[MinKey, MaxKey]"
+            ]
+          },
+          "keysExamined": 3129,
+          "seeks": 1,
+          "dupsTested": 0,
+          "dupsDropped": 0,
+          "peakTrackedMemBytes": 0
+        }
+      }
+    }
+  },
+  "queryShapeHash": "73D6A5BFEA07A4A64E785A14939B9EDFFF386896DA5D16180FBCE7A001187D96",
+  "command": {
+    "find": "orders",
+    "filter": {
+      "created_at": {
+        "$gte": "2026-06-01 00:00:00",
+        "$lt": "2026-06-08 00:00:00"
+      }
+    },
+    "projection": {
+      "_id": 1,
+      "status": 1,
+      "region": 1,
+      "created_at": 1
+    },
+    "$db": "dbms_index_lab"
+  },
+  "serverInfo": {
+    "host": "DESKTOP-AM0ER00",
+    "port": 27017,
+    "version": "9.0.8",
+    "gitVersion": "115a0fe2dcd8edd5bacd4557bd2e741a8e080665"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0
+}

@@ -1,0 +1,13 @@
+DBMS,N,config,operation,median_ms,min_ms,max_ms,throughput,note
+MongoDB,300000,A,E1_query,240.1671,198.3827,309.1873,,indexes=[]
+MongoDB,300000,B,E1_query,1.0048,0.8762,1.7146,,indexes=['idx_customer']
+MongoDB,300000,A,E2_query,559.1616,511.9136,843.0247,,indexes=['idx_status']
+MongoDB,300000,B,E2_query,6.911,5.4637,10.3046,,indexes=['idx_status_region_date']
+MongoDB,300000,A,E3_query,1.7115,1.4515,2.3452,,indexes=['idx_status_region_date']
+MongoDB,300000,B,E3_query,2.7757,2.4322,3.8491,,indexes=['idx_date_status_region']
+MySQL,300000,A,E1_query,162.4435,136.3481,183.8542,,indexes=[]
+MySQL,300000,B,E1_query,0.5208,0.4906,0.8612,,indexes=['idx_customer']
+MySQL,300000,A,E2_query,426.4511,408.4903,500.2378,,indexes=['idx_status']
+MySQL,300000,B,E2_query,4.0354,3.6607,4.3634,,indexes=['idx_status_region_date']
+MySQL,300000,A,E3_query,1.4987,1.3498,1.9038,,indexes=['idx_status_region_date']
+MySQL,300000,B,E3_query,1.362,1.257,1.636,,indexes=['idx_date_status_region']
