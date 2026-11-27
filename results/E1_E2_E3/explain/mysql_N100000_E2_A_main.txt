@@ -1,0 +1,8 @@
+=== EXPLAIN ===
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	orders	None	ref	idx_status	idx_status	66	const	49680	1.11	Using where
+
+=== EXPLAIN ANALYZE ===
+-> Filter: ((orders.region = 'Hanoi') and (orders.created_at >= TIMESTAMP'2026-06-01 00:00:00') and (orders.created_at < TIMESTAMP'2026-06-08 00:00:00'))  (cost=656 rows=552) (actual time=2.26..179 rows=185 loops=1)
+    -> Index lookup on orders using idx_status (status='completed')  (cost=656 rows=49680) (actual time=2.23..165 rows=60364 loops=1)
+
