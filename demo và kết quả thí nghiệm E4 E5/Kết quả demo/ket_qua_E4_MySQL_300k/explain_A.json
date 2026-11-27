@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "select_type": "SIMPLE",
+    "table": "orders",
+    "partitions": null,
+    "type": "range",
+    "possible_keys": "idx_status_date",
+    "key": "idx_status_date",
+    "key_len": "71",
+    "ref": null,
+    "rows": 1868,
+    "filtered": 100.0,
+    "Extra": "Using index condition"
+  }
+]

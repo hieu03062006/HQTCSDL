@@ -1,0 +1,34 @@
+[
+  {
+    "v": 2,
+    "key": {
+      "_id": 1
+    },
+    "name": "_id_"
+  },
+  {
+    "v": 2,
+    "key": {
+      "customer_id": 1
+    },
+    "name": "idx_customer"
+  },
+  {
+    "v": 2,
+    "key": {
+      "status": 1,
+      "region": 1,
+      "created_at": -1
+    },
+    "name": "idx_status_region_date"
+  },
+  {
+    "v": 2,
+    "key": {
+      "status": 1,
+      "created_at": 1,
+      "total_amount": 1
+    },
+    "name": "idx_status_date_amount"
+  }
+]

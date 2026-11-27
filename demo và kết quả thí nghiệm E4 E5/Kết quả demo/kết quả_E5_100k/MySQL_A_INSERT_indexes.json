@@ -1,0 +1,19 @@
+[
+  {
+    "Table": "orders_a_insert",
+    "Non_unique": 0,
+    "Key_name": "PRIMARY",
+    "Seq_in_index": 1,
+    "Column_name": "order_id",
+    "Collation": "A",
+    "Cardinality": 99138,
+    "Sub_part": null,
+    "Packed": null,
+    "Null": "",
+    "Index_type": "BTREE",
+    "Comment": "",
+    "Index_comment": "",
+    "Visible": "YES",
+    "Expression": null
+  }
+]

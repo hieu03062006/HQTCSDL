@@ -1,0 +1,13 @@
+{
+  "database": "e4_300k_20261126_221002_755176",
+  "mysql": "8.0.46",
+  "buffer_pool_bytes": 134217728,
+  "os": "Windows-11-10.0.22000-SP0",
+  "cpu": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+  "python": "3.14.10",
+  "driver": "26.10.0",
+  "order": [
+    "A",
+    "B"
+  ]
+}

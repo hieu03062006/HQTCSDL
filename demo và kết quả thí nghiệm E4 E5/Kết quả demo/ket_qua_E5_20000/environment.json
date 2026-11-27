@@ -1,0 +1,21 @@
+{
+  "VERSION()": "8.0.46",
+  "@@innodb_buffer_pool_size": 134217728,
+  "@@innodb_flush_log_at_trx_commit": 1,
+  "@@sync_binlog": 1,
+  "@@log_bin": 1,
+  "mongodb": "9.0.8",
+  "database": "e5_20k_20261126_224550_4f166a33",
+  "platform": "Windows-11-10.0.22000-SP0",
+  "cpu": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+  "python": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+  "pymongo": "4.20.2",
+  "mysql_connector": "26.10.0",
+  "write_concern": {
+    "w": 1,
+    "j": true
+  },
+  "warmup": 3,
+  "measured": 10,
+  "order": "MySQL then MongoDB; A,B,C; INSERT then UPDATE"
+}

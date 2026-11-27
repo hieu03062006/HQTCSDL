@@ -1,0 +1,36 @@
+[
+  {
+    "Table": "orders_b_update",
+    "Non_unique": 0,
+    "Key_name": "PRIMARY",
+    "Seq_in_index": 1,
+    "Column_name": "order_id",
+    "Collation": "A",
+    "Cardinality": 297860,
+    "Sub_part": null,
+    "Packed": null,
+    "Null": "",
+    "Index_type": "BTREE",
+    "Comment": "",
+    "Index_comment": "",
+    "Visible": "YES",
+    "Expression": null
+  },
+  {
+    "Table": "orders_b_update",
+    "Non_unique": 1,
+    "Key_name": "idx_customer",
+    "Seq_in_index": 1,
+    "Column_name": "customer_id",
+    "Collation": "A",
+    "Cardinality": 48940,
+    "Sub_part": null,
+    "Packed": null,
+    "Null": "",
+    "Index_type": "BTREE",
+    "Comment": "",
+    "Index_comment": "",
+    "Visible": "YES",
+    "Expression": null
+  }
+]

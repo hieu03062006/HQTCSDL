@@ -1,0 +1,1 @@
+ALTER TABLE orders DROP INDEX idx_status_date, ADD INDEX idx_status_date_amount(status,created_at,total_amount)

@@ -1,0 +1,2 @@
+-> Filter: ((orders.`status` = 'completed') and (orders.created_at >= TIMESTAMP'2026-06-01 00:00:00') and (orders.created_at < TIMESTAMP'2026-06-08 00:00:00'))  (cost=28.1 rows=129) (actual time=0.0293..0.123 rows=129 loops=1)
+    -> Covering index range scan on orders using idx_status_date_amount over (status = 'completed' AND '2026-06-01 00:00:00' <= created_at < '2026-06-08 00:00:00')  (cost=28.1 rows=129) (actual time=0.0264..0.0921 rows=129 loops=1)

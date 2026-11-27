@@ -1,0 +1,7 @@
+dbms,N,config,data_bytes,secondary_index_bytes,total_index_bytes,logical_bytes,index_sizes
+MySQL,20000,A,2637824,0,,,
+MySQL,20000,B,2637824,376832,,,
+MySQL,20000,C,2637824,3555328,,,
+MongoDB,20000,A,1318912,0,217088,4586305,"{""_id_"": 217088}"
+MongoDB,20000,B,1318912,188416,405504,4586305,"{""_id_"": 217088, ""idx_customer"": 188416}"
+MongoDB,20000,C,1318912,794624,1011712,4586305,"{""_id_"": 217088, ""idx_customer"": 188416, ""idx_status_region_date"": 258048, ""idx_status_date_amount"": 348160}"

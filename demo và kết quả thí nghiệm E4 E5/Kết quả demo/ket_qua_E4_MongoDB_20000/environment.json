@@ -1,0 +1,14 @@
+{
+  "database": "e4_20k_20261126_224547_66a69c18",
+  "mongodb": "9.0.8",
+  "python": "3.14.10",
+  "driver": "4.20.2",
+  "platform": "Windows-11-10.0.22000-SP0",
+  "cpu": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+  "order": [
+    "A",
+    "B"
+  ],
+  "warmups": 3,
+  "measured": 10
+}

@@ -1,0 +1,1 @@
+CREATE INDEX idx_status_date ON orders(status,created_at)
