@@ -1,0 +1,21 @@
+{
+  "data_type": "synthetic; not real customer transactions",
+  "seed": 20261122,
+  "order_count": 300000,
+  "customer_id_range": [
+    1,
+    50000
+  ],
+  "time_zone": "UTC",
+  "time_window": [
+    "2025-01-01T00:00:00+00:00",
+    "2026-11-01T00:00:00+00:00"
+  ],
+  "mysql_primary_key": "order_id",
+  "mongodb_id_mapping": "_id == order_id",
+  "format": {
+    "mysql": "orders_300000.csv",
+    "mongodb": "orders_300000.mongo.jsonl"
+  },
+  "note": "Rows generated once and exported twice; values correspond 1:1, except date storage types and primary key name."
+}
