@@ -1,7 +1,7 @@
 === EXPLAIN ===
 id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
-1	SIMPLE	orders	None	ref	idx_status_region_date	idx_status_region_date	66	const	49606	100.0	Using index
+1	SIMPLE	orders	None	ref	idx_status_region_date	idx_status_region_date	66	const	49662	100.0	Using index
 
 === EXPLAIN ANALYZE ===
--> Covering index lookup on orders using idx_status_region_date (status='completed')  (cost=6017 rows=49606) (actual time=0.334..56 rows=60364 loops=1)
+-> Covering index lookup on orders using idx_status_region_date (status='completed')  (cost=6024 rows=49662) (actual time=0.143..29.4 rows=60364 loops=1)
 

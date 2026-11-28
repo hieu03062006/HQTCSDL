@@ -1,8 +1,8 @@
 === EXPLAIN ===
 id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
-1	SIMPLE	orders	None	ALL	None	None	None	None	99249	10.0	Using where
+1	SIMPLE	orders	None	ALL	None	None	None	None	99286	10.0	Using where
 
 === EXPLAIN ANALYZE ===
--> Filter: (orders.customer_id = 15423)  (cost=10125 rows=9925) (actual time=3.45..50 rows=6 loops=1)
-    -> Table scan on orders  (cost=10125 rows=99249) (actual time=0.227..43.2 rows=100000 loops=1)
+-> Filter: (orders.customer_id = 15423)  (cost=10129 rows=9929) (actual time=1.41..40.5 rows=6 loops=1)
+    -> Table scan on orders  (cost=10129 rows=99286) (actual time=0.123..35.3 rows=100000 loops=1)
 

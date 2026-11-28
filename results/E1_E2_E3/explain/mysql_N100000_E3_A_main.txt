@@ -3,6 +3,6 @@ id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered
 1	SIMPLE	orders	None	ref	idx_status_region_date	idx_status_region_date	164	const,const	34412	100.0	Using index
 
 === EXPLAIN ANALYZE ===
--> Limit: 100 row(s)  (cost=4174 rows=100) (actual time=0.406..0.434 rows=100 loops=1)
-    -> Covering index lookup on orders using idx_status_region_date (status='completed', region='Hanoi')  (cost=4174 rows=34412) (actual time=0.405..0.424 rows=100 loops=1)
+-> Limit: 100 row(s)  (cost=4174 rows=100) (actual time=0.137..0.15 rows=100 loops=1)
+    -> Covering index lookup on orders using idx_status_region_date (status='completed', region='Hanoi')  (cost=4174 rows=34412) (actual time=0.136..0.145 rows=100 loops=1)
 

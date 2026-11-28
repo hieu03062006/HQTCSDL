@@ -21,7 +21,7 @@
     "planCacheShapeHash": "25CDD65A",
     "planCacheKey": "826ED7A9",
     "optimizationTimeMillis": 0,
-    "optimizationTimeMicros": 358,
+    "optimizationTimeMicros": 306,
     "maxIndexedOrSolutionsReached": false,
     "maxIndexedAndSolutionsReached": false,
     "maxScansToExplodeReached": false,
@@ -77,15 +77,15 @@
   "executionStats": {
     "executionSuccess": true,
     "nReturned": 996,
-    "executionTimeMillis": 6,
-    "executionTimeMicros": 6041,
+    "executionTimeMillis": 3,
+    "executionTimeMicros": 3737,
     "totalKeysExamined": 996,
     "totalDocsExamined": 996,
     "executionStages": {
       "isCached": false,
       "stage": "PROJECTION_SIMPLE",
       "nReturned": 996,
-      "executionTimeMillisEstimate": 3,
+      "executionTimeMillisEstimate": 2,
       "works": 997,
       "advanced": 996,
       "needTime": 0,
@@ -102,7 +102,7 @@
       "inputStage": {
         "stage": "FETCH",
         "nReturned": 996,
-        "executionTimeMillisEstimate": 3,
+        "executionTimeMillisEstimate": 2,
         "works": 997,
         "advanced": 996,
         "needTime": 0,
@@ -180,7 +180,7 @@
     "$db": "dbms_index_lab"
   },
   "serverInfo": {
-    "host": "DESKTOP-AM0ER00",
+    "host": "DESKTOP-CHRNOA0",
     "port": 27017,
     "version": "9.0.8",
     "gitVersion": "115a0fe2dcd8edd5bacd4557bd2e741a8e080665"

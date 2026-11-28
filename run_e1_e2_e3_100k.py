@@ -16,7 +16,7 @@ MYSQL_CONFIG = {
     "host": "localhost",
     "port": 3306,
     "user": "root",
-    "password": "73790508",
+    "password": os.environ.get("MYSQL_PASSWORD", "73790508"),
     "database": DB_NAME,
 }
 

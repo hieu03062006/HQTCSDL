@@ -12,7 +12,7 @@
     "planCacheShapeHash": "89C71E0D",
     "planCacheKey": "68FA97E7",
     "optimizationTimeMillis": 0,
-    "optimizationTimeMicros": 284,
+    "optimizationTimeMicros": 287,
     "maxIndexedOrSolutionsReached": false,
     "maxIndexedAndSolutionsReached": false,
     "maxScansToExplodeReached": false,
@@ -58,7 +58,7 @@
     "executionSuccess": true,
     "nReturned": 6,
     "executionTimeMillis": 0,
-    "executionTimeMicros": 521,
+    "executionTimeMicros": 496,
     "totalKeysExamined": 6,
     "totalDocsExamined": 6,
     "executionStages": {
@@ -145,7 +145,7 @@
     "$db": "dbms_index_lab"
   },
   "serverInfo": {
-    "host": "DESKTOP-AM0ER00",
+    "host": "DESKTOP-CHRNOA0",
     "port": 27017,
     "version": "9.0.8",
     "gitVersion": "115a0fe2dcd8edd5bacd4557bd2e741a8e080665"

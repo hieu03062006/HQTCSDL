@@ -3,5 +3,5 @@ id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered
 1	SIMPLE	orders	None	ref	idx_customer	idx_customer	4	const	6	100.0	None
 
 === EXPLAIN ANALYZE ===
--> Index lookup on orders using idx_customer (customer_id=15423)  (cost=2.1 rows=6) (actual time=0.0338..0.0368 rows=6 loops=1)
+-> Index lookup on orders using idx_customer (customer_id=15423)  (cost=2.1 rows=6) (actual time=0.0434..0.0464 rows=6 loops=1)
 

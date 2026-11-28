@@ -1,8 +1,8 @@
 === EXPLAIN ===
 id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
-1	SIMPLE	orders	None	range	idx_status_region_date	idx_status_region_date	169	None	11021	100.0	Using where; Using index for skip scan
+1	SIMPLE	orders	None	range	idx_status_region_date	idx_status_region_date	169	None	11033	100.0	Using where; Using index for skip scan
 
 === EXPLAIN ANALYZE ===
--> Filter: ((orders.created_at >= TIMESTAMP'2026-06-01 00:00:00') and (orders.created_at < TIMESTAMP'2026-06-08 00:00:00'))  (cost=3030 rows=11021) (actual time=0.0423..2.67 rows=996 loops=1)
-    -> Covering index skip scan on orders using idx_status_region_date over '2026-06-08 00:00:00' < created_at <= '2026-06-01 00:00:00'  (cost=3030 rows=11021) (actual time=0.0393..2.47 rows=996 loops=1)
+-> Filter: ((orders.created_at >= TIMESTAMP'2026-06-01 00:00:00') and (orders.created_at < TIMESTAMP'2026-06-08 00:00:00'))  (cost=3035 rows=11033) (actual time=0.0294..1.53 rows=996 loops=1)
+    -> Covering index skip scan on orders using idx_status_region_date over '2026-06-08 00:00:00' < created_at <= '2026-06-01 00:00:00'  (cost=3035 rows=11033) (actual time=0.0278..1.42 rows=996 loops=1)
 

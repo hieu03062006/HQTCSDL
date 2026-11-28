@@ -31,7 +31,7 @@
     "planCacheShapeHash": "BAADA7CD",
     "planCacheKey": "4C7C686A",
     "optimizationTimeMillis": 0,
-    "optimizationTimeMicros": 368,
+    "optimizationTimeMicros": 244,
     "maxIndexedOrSolutionsReached": false,
     "maxIndexedAndSolutionsReached": false,
     "maxScansToExplodeReached": false,
@@ -96,15 +96,15 @@
   "executionStats": {
     "executionSuccess": true,
     "nReturned": 185,
-    "executionTimeMillis": 191,
-    "executionTimeMicros": 191958,
+    "executionTimeMillis": 202,
+    "executionTimeMicros": 202920,
     "totalKeysExamined": 60364,
     "totalDocsExamined": 60364,
     "executionStages": {
       "isCached": false,
       "stage": "PROJECTION_SIMPLE",
       "nReturned": 185,
-      "executionTimeMillisEstimate": 183,
+      "executionTimeMillisEstimate": 169,
       "works": 60365,
       "advanced": 185,
       "needTime": 60179,
@@ -140,7 +140,7 @@
           ]
         },
         "nReturned": 185,
-        "executionTimeMillisEstimate": 162,
+        "executionTimeMillisEstimate": 169,
         "works": 60365,
         "advanced": 185,
         "needTime": 60179,
@@ -154,7 +154,7 @@
         "inputStage": {
           "stage": "IXSCAN",
           "nReturned": 60364,
-          "executionTimeMillisEstimate": 51,
+          "executionTimeMillisEstimate": 64,
           "works": 60365,
           "advanced": 60364,
           "needTime": 0,
@@ -210,7 +210,7 @@
     "$db": "dbms_index_lab"
   },
   "serverInfo": {
-    "host": "DESKTOP-AM0ER00",
+    "host": "DESKTOP-CHRNOA0",
     "port": 27017,
     "version": "9.0.8",
     "gitVersion": "115a0fe2dcd8edd5bacd4557bd2e741a8e080665"
