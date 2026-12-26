@@ -1,0 +1,71 @@
+[
+  {
+    "orders": 20000,
+    "unique_order_ids": 20000,
+    "distinct_customers": 16410,
+    "customer_15423_orders": 2,
+    "total_amount_VND": 38987284000,
+    "min_created_at_UTC": "2025-01-01 00:25:50",
+    "max_created_at_UTC": "2026-10-31 23:30:24",
+    "status": {
+      "completed": 12097,
+      "cancelled": 1512,
+      "pending": 3297,
+      "confirmed": 3094
+    },
+    "region": {
+      "Other": 1979,
+      "Hanoi": 6037,
+      "DaNang": 2390,
+      "HoChiMinh": 6017,
+      "CanTho": 1622,
+      "HaiPhong": 1955
+    }
+  },
+  {
+    "orders": 100000,
+    "unique_order_ids": 100000,
+    "distinct_customers": 43168,
+    "customer_15423_orders": 6,
+    "total_amount_VND": 193974914000,
+    "min_created_at_UTC": "2025-01-01 00:07:26",
+    "max_created_at_UTC": "2026-10-31 23:44:35",
+    "status": {
+      "completed": 60364,
+      "cancelled": 7945,
+      "pending": 16757,
+      "confirmed": 14934
+    },
+    "region": {
+      "Other": 10172,
+      "Hanoi": 30061,
+      "DaNang": 12087,
+      "HoChiMinh": 29897,
+      "CanTho": 8021,
+      "HaiPhong": 9762
+    }
+  },
+  {
+    "orders": 300000,
+    "unique_order_ids": 300000,
+    "distinct_customers": 49875,
+    "customer_15423_orders": 9,
+    "total_amount_VND": 582312972000,
+    "min_created_at_UTC": "2025-01-01 00:01:11",
+    "max_created_at_UTC": "2026-10-31 23:51:12",
+    "status": {
+      "completed": 180383,
+      "cancelled": 23827,
+      "pending": 50820,
+      "confirmed": 44970
+    },
+    "region": {
+      "Other": 30143,
+      "Hanoi": 89797,
+      "DaNang": 36009,
+      "HoChiMinh": 89782,
+      "CanTho": 24385,
+      "HaiPhong": 29884
+    }
+  }
+]
