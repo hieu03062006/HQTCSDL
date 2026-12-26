@@ -8,6 +8,6 @@ if errorlevel 1 (
   %E4_PY% -m pip install mysql-connector-python
   if errorlevel 1 goto done
 )
-%E4_PY% run.py
+%E4_PY% run_E4_MySQL_100k.py
 :done
 pause

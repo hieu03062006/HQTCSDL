@@ -5,12 +5,17 @@ import json
 import platform
 import statistics
 from datetime import datetime, timezone 
+import pymongo
+import mysql.connector
+
+N_SCALE = 300000
+DB_NAME = "dbms_index_lab"
 MONGO_URI = "mongodb://localhost:27017/"
 MYSQL_CONFIG = {
     "host": "localhost",
     "port": 3306,
     "user": "root",
-    "password": "73790508",  # <-- Điền mật khẩu MySQL của bạn vào đây
+    "password": os.environ.get("MYSQL_PASSWORD", "73790508"),
     "database": DB_NAME,
 }
 

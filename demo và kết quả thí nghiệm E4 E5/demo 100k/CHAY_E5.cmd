@@ -8,6 +8,6 @@ if errorlevel 1 (
   %E5_PY% -m pip install pymongo mysql-connector-python
   if errorlevel 1 goto done
 )
-%E5_PY% run.py
+for %%f in (run_E5_*.py) do %E5_PY% "%%f"
 :done
 pause
